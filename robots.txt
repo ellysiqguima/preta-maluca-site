@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ellysiqguima.github.io/preta-maluca-site/sitemap.xml

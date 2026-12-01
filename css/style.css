@@ -955,6 +955,11 @@ img {
     color: #E5D8CD;
 }
 
+.footer-brand .footer-official {
+    color: var(--yellow);
+    font-weight: 700;
+}
+
 .footer-links {
     display: flex;
     flex-direction: column;
