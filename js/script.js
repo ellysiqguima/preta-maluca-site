@@ -7,6 +7,279 @@
 document.addEventListener("DOMContentLoaded", () => {
 
     const WHATSAPP = "351935967955";
+    let currentLanguage = "pt";
+
+    const acaiLabels = {
+        pt: {
+            extra: "Adicionais extra",
+            base: "Preço base",
+            total: "Preço total",
+            selected: "Toppings escolhidos",
+            included: "Toppings incluídos",
+            extraCount: "Toppings adicionais",
+            extraValue: "Valor dos toppings adicionais",
+            orderIntro: "Olá! Gostaria de encomendar um açaí personalizado",
+            noToppings: "Sem toppings"
+        },
+        en: {
+            "catalogTag": "CHOOSE YOUR TREAT",
+            "catalogTitle": "The complete menu",
+            "catalogIntro": "Explore our products, prices and available options.",
+            "cakesTitle": "Cakes",
+            "cakesIntro": "Cakes made with care for every occasion.",
+            "birthdayCakes": "Celebration cakes",
+            "customCakes": "Custom cakes - prices on request.",
+            "homemadeCakes": "Homemade cakes",
+            "filledCakes": "Simple filled cakes",
+            "priceOnRequest": "Prices on request",
+            "askPrice": "Enquire / Order",
+            "sweetsTitle": "Sweets and desserts",
+            "sweetsIntro": "Little moments of happiness.",
+            "jarDescription": "Cake and filling layers.",
+            "brigadeiroDescription": "Brazilian sweets.",
+            "madeToOrder": "Available by pre-order only.",
+            "seasonalMadeToOrder": "Only during strawberry season and by pre-order.",
+            "askAvailability": "Check availability",
+            "mousseDescription": "Creamy dessert.",
+            "order": "Order",
+            "acaiIntro": "Personalise your cup or choose the bottled option.",
+            "bottleAcai": "Bottled açaí",
+            "bottleAcaiDescription": "Bottle format.",
+            "buildAcai": "Build your personalised açaí",
+            "buildAcaiIntro": "Choose the size and your favourite toppings.",
+            "chooseSize": "1. Choose the size",
+            "includedNote": "Includes up to 4 toppings, including fruit and sauce. The 1000 ml size includes up to 6 toppings.",
+            "toppings": "Sauces",
+            "dryToppings": "Dry toppings",
+            "fruits": "Fruit",
+            "selectedAdditions": "Selected toppings",
+            "acaiPriceNote": "Each topping above the included quantity costs 0.50 €. The 1000 ml size includes up to 6 toppings; the others include up to 4.",
+            "sendAcaiOrder": "Send your choice via WhatsApp",
+            "drinksTitle": "Drinks",
+            "drinksIntro": "For every moment.",
+            "winterOnly": "Available only in winter.",
+            "summerOnly": "Summer special.",
+            "milkshakeDescription": "Flavours: strawberry, chocolate or vanilla. Choose a topping.",
+            "flavour": "Flavour",
+            "topping": "Topping",
+            "orderByWhatsapp": "Order via WhatsApp",
+            "savouryTitle": "Savoury snacks",
+            "savouryIntro": "Savoury options for any time.",
+            "cheeseBreadDescription": "10 units.",
+            "frozenTitle": "Frozen treats",
+            "frozenIntro": "A creamy and refreshing option.",
+            "FEITO COM AMOR, SERVIDO COM CARINHO": "MADE WITH LOVE, SERVED WITH CARE",
+            "Dos bolos caseiros ao delicioso açaí, temos sempre algo especial para adoçar o teu dia.": "From homemade cakes to delicious açaí, we always have something special to sweeten your day.",
+            "Visita-nos →": "Visit us →",
+            "EDIÇÃO ESPECIAL": "SPECIAL EDITION",
+            "Um Natal ainda mais docinho!": "A Christmas even sweeter!",
+            "Descobre as nossas sobremesas especiais de Natal e torna a tua mesa ainda mais deliciosa.": "Discover our special Christmas desserts and make your table even more delicious.",
+            "Consultar sobremesas →": "Explore desserts →",
+            "A NOSSA HISTÓRIA": "OUR STORY",
+            "Mais do que doces, momentos especiais.": "More than sweets, special moments.",
+            "A PRETA MALUCA nasceu da paixão por criar momentos felizes através dos sabores.": "PRETA MALUCA was born from a passion for creating happy moments through flavour.",
+            "Aqui encontras o carinho da doçaria brasileira, bolos preparados com dedicação e delícias para partilhar com quem mais gostas.": "Here you will find the warmth of Brazilian sweets, cakes made with dedication and treats to share with those you love.",
+            "Cada encomenda é especial e cada cliente faz parte da nossa história.": "Every order is special and every customer is part of our story.",
+            "ESTAMOS À TUA ESPERA": "WE ARE WAITING FOR YOU",
+            "Vem adoçar o teu dia!": "Come sweeten your day!",
+            "Visita-nos ou entra em contacto connosco.": "Visit us or get in touch.",
+            "Onde estamos": "Where to find us",
+            "Ver localização →": "View location →",
+            "Enviar mensagem →": "Send message →",
+            "Segue as nossas delícias!": "Follow our treats!",
+            "Acompanha as novidades, os bolos e todas as nossas criações.": "Follow our news, cakes and all our creations.",
+            "Explorar": "Explore",
+            "Feito com amor e servido com carinho.": "Made with love and served with care.",
+            "Website oficial da PRETA MALUCA": "Official PRETA MALUCA website",
+            "Todos os direitos reservados. by Grazielly Guimarães": "All rights reserved. by Grazielly Guimarães",
+            "Caseiros e de aniversário": "Homemade and celebration cakes",
+            "Tosta Mista": "Ham and cheese toastie",
+            "Taças e combinações deliciosas": "Delicious bowls and combinations",
+            "Café, cappuccino e muito mais": "Coffee, cappuccino and much more",
+            "Pequenas delícias salgadas": "Small savoury treats",
+            "Preços por tamanho": "Prices by size",
+            "Pequenos salgados artesanais": "Small handmade savoury snacks",
+            "Bolos caseiros, recheados e de aniversário.": "Homemade, filled and celebration cakes.",
+            "Vários tamanhos, frutas e adicionais.": "Various sizes, fruits and toppings.",
+            "Café, cappuccino, milkshake e outras bebidas.": "Coffee, cappuccino, milkshake and other drinks.",
+            "Tosta Mista, Crepioca e pãezinhos de queijo.": "Ham and cheese toastie, crepioca and cheese rolls.",
+            "Uma delícia cremosa e refrescante por 3,50 €.": "A creamy, refreshing treat for 3.50 €.",
+            "🍰 Bolos caseiros & Açaí": "🍰 Homemade cakes & Açaí",
+            "🚗 Também disponível no Uber Eats!": "🚗 Also available on Uber Eats!",
+            "ESCOLHE A TUA DELÍCIA": "CHOOSE YOUR TREAT",
+            extra: "Extra toppings",
+            base: "Base price",
+            total: "Total price",
+            selected: "Selected toppings",
+            included: "Included toppings",
+            extraCount: "Extra toppings",
+            extraValue: "Value of extra toppings",
+            orderIntro: "Hello! I would like to order a personalised açaí",
+            noToppings: "No toppings"
+        },
+        fr: {
+            "catalogTag": "CHOISISSEZ VOTRE GOURMANDISE",
+            "catalogTitle": "Le menu complet",
+            "catalogIntro": "Découvrez nos produits, nos prix et les options disponibles.",
+            "cakesTitle": "Gâteaux",
+            "cakesIntro": "Des gâteaux préparés avec soin pour toutes les occasions.",
+            "birthdayCakes": "Gâteaux d'anniversaire",
+            "customCakes": "Gâteaux personnalisés - prix sur demande.",
+            "homemadeCakes": "Gâteaux maison",
+            "filledCakes": "Gâteaux fourrés simples",
+            "priceOnRequest": "Prix sur demande",
+            "askPrice": "Demander / Commander",
+            "sweetsTitle": "Douceurs et desserts",
+            "sweetsIntro": "Petits moments de bonheur.",
+            "jarDescription": "Couches de gâteau et garniture.",
+            "brigadeiroDescription": "Douceurs brésiliennes.",
+            "madeToOrder": "Disponible uniquement sur commande.",
+            "seasonalMadeToOrder": "Seulement pendant la saison des fraises et sur commande.",
+            "askAvailability": "Voir la disponibilité",
+            "mousseDescription": "Dessert crémeux.",
+            "order": "Commander",
+            "acaiIntro": "Personnalisez votre coupe ou choisissez le format en bouteille.",
+            "bottleAcai": "Açaï en bouteille",
+            "bottleAcaiDescription": "Format bouteille.",
+            "buildAcai": "Composez votre açaï personnalisé",
+            "buildAcaiIntro": "Choisissez la taille et vos garnitures préférées.",
+            "chooseSize": "1. Choisissez la taille",
+            "includedNote": "Inclut jusqu'à 4 garnitures, fruit et sauce compris. La taille de 1000 ml inclut jusqu'à 6 garnitures.",
+            "toppings": "Sauces",
+            "dryToppings": "Garnitures sèches",
+            "fruits": "Fruits",
+            "selectedAdditions": "Garnitures sélectionnées",
+            "acaiPriceNote": "Chaque garniture au-delà de la quantité incluse coûte 0,50 €. La taille de 1000 ml inclut jusqu'à 6 garnitures ; les autres en incluent jusqu'à 4.",
+            "sendAcaiOrder": "Envoyer votre choix par WhatsApp",
+            "drinksTitle": "Boissons",
+            "drinksIntro": "Pour accompagner chaque moment.",
+            "winterOnly": "Disponible uniquement en hiver.",
+            "summerOnly": "Spécial été.",
+            "milkshakeDescription": "Saveurs : fraise, chocolat ou vanille. Choisissez une garniture.",
+            "flavour": "Saveur",
+            "topping": "Garniture",
+            "orderByWhatsapp": "Commander par WhatsApp",
+            "savouryTitle": "Snacks salés",
+            "savouryIntro": "Options salées à toute heure.",
+            "cheeseBreadDescription": "10 unités.",
+            "frozenTitle": "Glaces",
+            "frozenIntro": "Une option crémeuse et rafraîchissante.",
+            "Dos bolos caseiros ao delicioso açaí, temos sempre algo especial para adoçar o teu dia.": "Des gâteaux maison à l’açaï délicieux, nous avons toujours quelque chose de spécial pour égayer votre journée.",
+            "Visita-nos →": "Nous rendre visite →",
+            "EDIÇÃO ESPECIAL": "ÉDITION SPÉCIAL",
+            "Um Natal ainda mais docinho!": "Un Noël encore plus gourmand !",
+            "Descobre as nossas sobremesas especiais de Natal e torna a tua mesa ainda mais deliciosa.": "Découvrez nos desserts spéciaux de Noël et rendez votre table encore plus gourmande.",
+            "Consultar sobremesas →": "Découvrir les desserts →",
+            "A NOSSA HISTÓRIA": "NOTRE HISTOIRE",
+            "Mais do que doces, momentos especiais.": "Plus que des douceurs, des moments spéciaux.",
+            "A PRETA MALUCA nasceu da paixão por criar momentos felizes através dos sabores.": "PRETA MALUCA est née de la passion de créer des moments heureux à travers les saveurs.",
+            "Aqui encontras o carinho da doçaria brasileira, bolos preparados com dedicação e delícias para partilhar com quem mais gostas.": "Ici, vous trouverez toute la tendresse des douceurs brésiliennes, des gâteaux préparés avec soin et des délices à partager.",
+            "Cada encomenda é especial e cada cliente faz parte da nossa história.": "Chaque commande est spéciale et chaque client fait partie de notre histoire.",
+            "ESTAMOS À TUA ESPERA": "NOUS VOUS ATTENDONS",
+            "Vem adoçar o teu dia!": "Venez adoucir votre journée !",
+            "Visita-nos ou entra em contacto connosco.": "Rendez-nous visite ou contactez-nous.",
+            "Onde estamos": "Où nous trouver",
+            "Ver localização →": "Voir l'emplacement →",
+            "Enviar mensagem →": "Envoyer un message →",
+            "Segue as nossas delícias!": "Suivez nos gourmandises !",
+            "Acompanha as novidades, os bolos e todas as nossas criações.": "Suivez nos nouveautés, nos gâteaux et toutes nos créations.",
+            "Explorar": "Découvrir",
+            "Feito com amor e servido com carinho.": "Fait avec amour et servi avec soin.",
+            "Website oficial da PRETA MALUCA": "Site officiel de PRETA MALUCA",
+            "Todos os direitos reservados. by Grazielly Guimarães": "Tous droits réservés. by Grazielly Guimarães",
+            "ESCOLHE A TUA DELÍCIA": "CHOISISSEZ VOTRE GOURMANDISE",
+            extra: "Garnitures supplémentaires",
+            base: "Prix de base",
+            total: "Prix total",
+            selected: "Garnitures choisies",
+            included: "Garnitures incluses",
+            extraCount: "Garnitures supplémentaires",
+            extraValue: "Valeur des garnitures supplémentaires",
+            orderIntro: "Bonjour ! Je voudrais commander un açaï personnalisé",
+            noToppings: "Sans garniture"
+        },
+        es: {
+            "catalogTag": "ELIGE TU DELICIA",
+            "catalogTitle": "El menú completo",
+            "catalogIntro": "Consulta nuestros productos, precios y opciones disponibles.",
+            "cakesTitle": "Tartas",
+            "cakesIntro": "Tartas preparadas con cariño para todas las ocasiones.",
+            "birthdayCakes": "Tartas de cumpleaños",
+            "customCakes": "Tartas personalizadas - precios bajo consulta.",
+            "homemadeCakes": "Tartas caseras",
+            "filledCakes": "Tartas rellenas sencillas",
+            "priceOnRequest": "Precios bajo consulta",
+            "askPrice": "Consultar / Pedir",
+            "sweetsTitle": "Dulces y postres",
+            "sweetsIntro": "Pequeños momentos de felicidad.",
+            "jarDescription": "Capas de tarta y relleno.",
+            "brigadeiroDescription": "Dulces brasileños.",
+            "madeToOrder": "Disponible solo por encargo.",
+            "seasonalMadeToOrder": "Solo en temporada de fresas y por encargo.",
+            "askAvailability": "Consultar disponibilidad",
+            "mousseDescription": "Postre cremoso.",
+            "order": "Pedir",
+            "acaiIntro": "Personaliza tu vaso o elige la opción en botella.",
+            "bottleAcai": "Açaí en botella",
+            "bottleAcaiDescription": "Formato botella.",
+            "buildAcai": "Prepara tu açaí personalizado",
+            "buildAcaiIntro": "Elige el tamaño y tus ingredientes favoritos.",
+            "chooseSize": "1. Elige el tamaño",
+            "includedNote": "Incluye hasta 4 ingredientes, contando fruta y cobertura. El tamaño de 1000 ml incluye hasta 6.",
+            "toppings": "Coberturas",
+            "dryToppings": "Ingredientes secos",
+            "fruits": "Frutas",
+            "selectedAdditions": "Ingredientes seleccionados",
+            "acaiPriceNote": "Cada ingrediente adicional a la cantidad incluida cuesta 0,50 €. El tamaño de 1000 ml incluye hasta 6 ingredientes; los demás incluyen hasta 4.",
+            "sendAcaiOrder": "Enviar elección por WhatsApp",
+            "drinksTitle": "Bebidas",
+            "drinksIntro": "Para acompañar cualquier momento.",
+            "winterOnly": "Disponible solo en invierno.",
+            "summerOnly": "Especial de verano.",
+            "milkshakeDescription": "Sabores: fresa, chocolate o vainilla. Elige una cobertura.",
+            "flavour": "Sabor",
+            "topping": "Cobertura",
+            "orderByWhatsapp": "Pedir por WhatsApp",
+            "savouryTitle": "Salados",
+            "savouryIntro": "Opciones saladas para cualquier hora.",
+            "cheeseBreadDescription": "10 unidades.",
+            "frozenTitle": "Helados",
+            "frozenIntro": "Una opción cremosa y refrescante.",
+            "Dos bolos caseiros ao delicioso açaí, temos sempre algo especial para adoçar o teu dia.": "De las tartas caseras al delicioso açaí, siempre tenemos algo especial para endulzar tu día.",
+            "Visita-nos →": "Visítanos →",
+            "EDIÇÃO ESPECIAL": "EDICIÓN ESPECIAL",
+            "Um Natal ainda mais docinho!": "¡Una Navidad aún más dulce!",
+            "Descobre as nossas sobremesas especiais de Natal e torna a tua mesa ainda mais deliciosa.": "Descubre nuestros postres especiales de Navidad y haz tu mesa aún más deliciosa.",
+            "Consultar sobremesas →": "Consultar postres →",
+            "A NOSSA HISTÓRIA": "NUESTRA HISTORIA",
+            "Mais do que doces, momentos especiais.": "Más que dulces, momentos especiales.",
+            "A PRETA MALUCA nasceu da paixão por criar momentos felizes através dos sabores.": "PRETA MALUCA nació de la pasión por crear momentos felices a través de los sabores.",
+            "Aqui encontras o carinho da doçaria brasileira, bolos preparados com dedicação e delícias para partilhar com quem mais gostas.": "Aquí encontrarás el cariño de la repostería brasileña, tartas preparadas con dedicación y delicias para compartir.",
+            "Cada encomenda é especial e cada cliente faz parte da nossa história.": "Cada pedido es especial y cada cliente forma parte de nuestra historia.",
+            "ESTAMOS À TUA ESPERA": "TE ESTAMOS ESPERANDO",
+            "Vem adoçar o teu dia!": "¡Ven a endulzar tu día!",
+            "Visita-nos ou entra em contacto connosco.": "Visítanos o ponte en contacto con nosotros.",
+            "Onde estamos": "Dónde estamos",
+            "Ver localização →": "Ver ubicación →",
+            "Enviar mensagem →": "Enviar mensaje →",
+            "Segue as nossas delícias!": "¡Sigue nuestras delicias!",
+            "Acompanha as novidades, os bolos e todas as nossas criações.": "Sigue las novedades, las tartas y todas nuestras creaciones.",
+            "Explorar": "Explorar",
+            "Feito com amor e servido com carinho.": "Hecho con amor y servido con cariño.",
+            "Website oficial da PRETA MALUCA": "Web oficial de PRETA MALUCA",
+            "Todos os direitos reservados. by Grazielly Guimarães": "Todos los derechos reservados. by Grazielly Guimarães",
+            "ESCOLHE A TUA DELÍCIA": "ELIGE TU DELICIA",
+            extra: "Ingredientes extra",
+            base: "Precio base",
+            total: "Precio total",
+            selected: "Ingredientes elegidos",
+            included: "Ingredientes incluidos",
+            extraCount: "Ingredientes adicionales",
+            extraValue: "Valor de los ingredientes adicionales",
+            orderIntro: "¡Hola! Quisiera pedir un açaí personalizado",
+            noToppings: "Sin ingredientes"
+        }
+    };
 
     /* =====================================
        1. MENU MOBILE
@@ -208,6 +481,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         const data = getAcaiSelection();
+        const labels = acaiLabels[currentLanguage] || acaiLabels.pt;
 
         if (acaiCount) {
             acaiCount.textContent = String(data.selected.length);
@@ -215,18 +489,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (acaiExtraCost) {
             acaiExtraCost.textContent = data.extraCount > 0
-                ? `Adicionais extra: ${data.extraCount} × 0,50 € = ${data.extraPrice.toFixed(2).replace(".", ",")} €`
-                : "Adicionais extra: 0,00 €";
+                ? `${labels.extra}: ${data.extraCount} × 0,50 € = ${data.extraPrice.toFixed(2).replace(".", ",")} €`
+                : `${labels.extra}: 0,00 €`;
         }
 
         if (acaiBasePrice) {
             acaiBasePrice.textContent =
-                `Preço base: ${data.basePrice.toFixed(2).replace(".", ",")} €`;
+                `${labels.base}: ${data.basePrice.toFixed(2).replace(".", ",")} €`;
         }
 
         if (acaiTotalPrice) {
             acaiTotalPrice.innerHTML =
-                `<strong>Preço total: ${data.totalPrice.toFixed(2).replace(".", ",")} €</strong>`;
+                `<strong>${labels.total}: ${data.totalPrice.toFixed(2).replace(".", ",")} €</strong>`;
         }
     }
 
@@ -249,21 +523,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const data = getAcaiSelection();
             const size = acaiSize.value;
+            const labels = acaiLabels[currentLanguage] || acaiLabels.pt;
 
             const toppings = data.selected.length
                 ? data.selected.join(", ")
-                : "Sem toppings";
+                : labels.noToppings;
 
             const message =
-                `Olá! Gostaria de encomendar um açaí personalizado de ${size} ml.
+                `${labels.orderIntro} de ${size} ml.
 
-Toppings escolhidos: ${toppings}.
+${labels.selected}: ${toppings}.
 
-Toppings incluídos: ${data.included}.
-Toppings adicionais: ${data.extraCount}.
-Valor dos toppings adicionais: ${data.extraPrice.toFixed(2).replace(".", ",")} €.
-Preço base: ${data.basePrice.toFixed(2).replace(".", ",")} €.
-Preço total: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
+${labels.included}: ${data.included}.
+${labels.extraCount}: ${data.extraCount}.
+${labels.extraValue}: ${data.extraPrice.toFixed(2).replace(".", ",")} €.
+${labels.base}: ${data.basePrice.toFixed(2).replace(".", ",")} €.
+${labels.total}: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
 
             const url =
                 `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`;
@@ -584,6 +859,7 @@ Preço total: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
 
     function translatePage(language) {
 
+        currentLanguage = language;
         const dictionary = translations[language] || {};
 
         const walker = document.createTreeWalker(
@@ -606,7 +882,8 @@ Preço total: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
                 continue;
             }
 
-            const translated = dictionary[trimmed];
+            const normalized = trimmed.replace(/\s+/g, " ");
+            const translated = dictionary[normalized] || dictionary[trimmed];
 
             if (translated) {
 
@@ -620,6 +897,15 @@ Preço total: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
                 node.nodeValue = original;
             }
         }
+
+        document.querySelectorAll("[data-i18n]").forEach(element => {
+            const key = element.dataset.i18n;
+            if (dictionary[key]) {
+                element.textContent = dictionary[key];
+            }
+        });
+
+        updateAcaiSummary();
 
         document.documentElement.lang =
             language === "en" ? "en-GB" :
