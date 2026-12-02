@@ -22,6 +22,46 @@ document.addEventListener("DOMContentLoaded", () => {
             noToppings: "Sem toppings"
         },
         en: {
+            "UM MUNDO DE SABORES": "A WORLD OF FLAVOURS",
+            "Descobre as delícias que preparámos especialmente para ti.": "Discover the treats we prepared especially for you.",
+            "Brigadeiros e sobremesas": "Brigadeiros and desserts",
+            "Especial": "Special",
+            "BOLOS": "CAKES",
+            "DOCES": "SWEETS",
+            "GELADOS": "FROZEN TREATS",
+            "Sob consulta": "On request",
+            "Bolos personalizados para tornar cada celebração inesquecível.": "Personalised cakes to make every celebration unforgettable.",
+            "Camadas deliciosas de bolo e recheio para adoçar qualquer momento.": "Delicious layers of cake and filling to sweeten every moment.",
+            "Os tradicionais docinhos brasileiros, feitos com muito carinho.": "Traditional Brazilian sweets, made with great care.",
+            "Escolhe o tamanho, as frutas e os teus adicionais favoritos.": "Choose the size, fruit and your favourite toppings.",
+            "Açaí personalizado": "Personalised açaí",
+            "Dez pãezinhos de queijo, perfeitos para acompanhar o teu café.": "Ten cheese rolls, perfect to enjoy with your coffee.",
+            "Uma delícia gourmet cremosa e refrescante para qualquer momento.": "A creamy and refreshing gourmet treat for any moment.",
+            "Consultar menu completo →": "View complete menu →",
+            "TUDO O QUE TEMOS PARA TI": "EVERYTHING WE HAVE FOR YOU",
+            "Consulta as nossas opções e escolhe a tua próxima delícia.": "Explore our options and choose your next treat.",
+            "Brigadeiros, mousse, bolos de pote e muito mais.": "Brigadeiros, mousse, cake jars and much more.",
+            "Tosta Mista, Crepioca e pãezinhos de queijo.": "Ham and cheese toastie, crepioca and cheese rolls.",
+            "Bolos feitos com carinho": "Cakes made with care",
+            "Ingredientes selecionados": "Carefully selected ingredients",
+            "Sabor brasileiro em Santo Tirso": "Brazilian flavour in Santo Tirso",
+            "Leite condensado": "Condensed milk",
+            "Leite Condensado": "Condensed milk",
+            "Calda de morango": "Strawberry sauce",
+            "Calda de chocolate": "Chocolate sauce",
+            "Morango": "Strawberry",
+            "Chocolate": "Chocolate",
+            "Baunilha": "Vanilla",
+            "Paçoca": "Peanut brittle",
+            "Pintarolas": "Sprinkles",
+            "Granola": "Granola",
+            "Marshmallow": "Marshmallow",
+            "Escamas de chocolate ao leite": "Milk chocolate flakes",
+            "Morango (dependendo da época)": "Strawberry (subject to season)",
+            "Adicionais selecionados": "Selected toppings",
+            "Adicionais extra": "Extra toppings",
+            "Preço base": "Base price",
+            "Preço total": "Total price",
             "catalogTag": "CHOOSE YOUR TREAT",
             "catalogTitle": "The complete menu",
             "catalogIntro": "Explore our products, prices and available options.",
@@ -118,6 +158,46 @@ document.addEventListener("DOMContentLoaded", () => {
             noToppings: "No toppings"
         },
         fr: {
+            "UM MUNDO DE SABORES": "UN MONDE DE SAVEURS",
+            "Descobre as delícias que preparámos especialmente para ti.": "Découvrez les gourmandises que nous avons préparées spécialement pour vous.",
+            "Brigadeiros e sobremesas": "Brigadeiros et desserts",
+            "Especial": "Spécial",
+            "BOLOS": "GÂTEAUX",
+            "DOCES": "DOUCEURS",
+            "GELADOS": "GLACES",
+            "Sob consulta": "Sur demande",
+            "Bolos personalizados para tornar cada celebração inesquecível.": "Gâteaux personnalisés pour rendre chaque célébration inoubliable.",
+            "Camadas deliciosas de bolo e recheio para adoçar qualquer momento.": "Couches délicieuses de gâteau et garniture pour adoucir chaque moment.",
+            "Os tradicionais docinhos brasileiros, feitos com muito carinho.": "Les douceurs brésiliennes traditionnelles, préparées avec soin.",
+            "Escolhe o tamanho, as frutas e os teus adicionais favoritos.": "Choisissez la taille, les fruits et vos garnitures préférées.",
+            "Açaí personalizado": "Açaï personnalisé",
+            "Dez pãezinhos de queijo, perfeitos para acompanhar o teu café.": "Dix petits pains au fromage, parfaits avec votre café.",
+            "Uma delícia gourmet cremosa e refrescante para qualquer momento.": "Une gourmandise crémeuse et rafraîchissante pour chaque moment.",
+            "Consultar menu completo →": "Voir le menu complet →",
+            "TUDO O QUE TEMOS PARA TI": "TOUT CE QUE NOUS AVONS POUR VOUS",
+            "Consulta as nossas opções e escolhe a tua próxima delícia.": "Découvrez nos options et choisissez votre prochaine gourmandise.",
+            "Brigadeiros, mousse, bolos de pote e muito mais.": "Brigadeiros, mousse, gâteaux en pot et bien plus.",
+            "Tosta Mista, Crepioca e pãezinhos de queijo.": "Croque-monsieur, crepioca et petits pains au fromage.",
+            "Bolos feitos com carinho": "Gâteaux faits avec soin",
+            "Ingredientes selecionados": "Ingrédients soigneusement sélectionnés",
+            "Sabor brasileiro em Santo Tirso": "Saveur brésilienne à Santo Tirso",
+            "Leite condensado": "Lait concentré",
+            "Leite Condensado": "Lait concentré",
+            "Calda de morango": "Coulis de fraise",
+            "Calda de chocolate": "Coulis de chocolat",
+            "Morango": "Fraise",
+            "Chocolate": "Chocolat",
+            "Baunilha": "Vanille",
+            "Paçoca": "Pâte d'arachide",
+            "Pintarolas": "Pailletes",
+            "Granola": "Granola",
+            "Marshmallow": "Guimauve",
+            "Escamas de chocolate ao leite": "Écailles de chocolat au lait",
+            "Morango (dependendo da época)": "Fraise (selon la saison)",
+            "Adicionais selecionados": "Garnitures sélectionnées",
+            "Adicionais extra": "Garnitures supplémentaires",
+            "Preço base": "Prix de base",
+            "Preço total": "Prix total",
             "catalogTag": "CHOISISSEZ VOTRE GOURMANDISE",
             "catalogTitle": "Le menu complet",
             "catalogIntro": "Découvrez nos produits, nos prix et les options disponibles.",
@@ -199,6 +279,46 @@ document.addEventListener("DOMContentLoaded", () => {
             noToppings: "Sans garniture"
         },
         es: {
+            "UM MUNDO DE SABORES": "UN MUNDO DE SABORES",
+            "Descobre as delícias que preparámos especialmente para ti.": "Descubre las delicias que hemos preparado especialmente para ti.",
+            "Brigadeiros e sobremesas": "Brigadeiros y postres",
+            "Especial": "Especial",
+            "BOLOS": "TARTAS",
+            "DOCES": "DULCES",
+            "GELADOS": "HELADOS",
+            "Sob consulta": "Bajo consulta",
+            "Bolos personalizados para tornar cada celebração inesquecível.": "Tartas personalizadas para hacer cada celebración inolvidable.",
+            "Camadas deliciosas de bolo e recheio para adoçar qualquer momento.": "Deliciosas capas de tarta y relleno para endulzar cualquier momento.",
+            "Os tradicionais docinhos brasileiros, feitos com muito carinho.": "Los tradicionales dulces brasileños, hechos con mucho cariño.",
+            "Escolhe o tamanho, as frutas e os teus adicionais favoritos.": "Elige el tamaño, las frutas y tus ingredientes favoritos.",
+            "Açaí personalizado": "Açaí personalizado",
+            "Dez pãezinhos de queijo, perfeitos para acompanhar o teu café.": "Diez panecillos de queso, perfectos para acompañar tu café.",
+            "Uma delícia gourmet cremosa e refrescante para qualquer momento.": "Una delicia gourmet cremosa y refrescante para cualquier momento.",
+            "Consultar menu completo →": "Consultar menú completo →",
+            "TUDO O QUE TEMOS PARA TI": "TODO LO QUE TENEMOS PARA TI",
+            "Consulta as nossas opções e escolhe a tua próxima delícia.": "Consulta nuestras opciones y elige tu próxima delicia.",
+            "Brigadeiros, mousse, bolos de pote e muito mais.": "Brigadeiros, mousse, tartas en vaso y mucho más.",
+            "Tosta Mista, Crepioca e pãezinhos de queijo.": "Sándwich mixto, crepioca y panecillos de queso.",
+            "Bolos feitos com carinho": "Tartas hechas con cariño",
+            "Ingredientes selecionados": "Ingredientes seleccionados",
+            "Sabor brasileiro em Santo Tirso": "Sabor brasileño en Santo Tirso",
+            "Leite condensado": "Leche condensada",
+            "Leite Condensado": "Leche condensada",
+            "Calda de morango": "Sirope de fresa",
+            "Calda de chocolate": "Sirope de chocolate",
+            "Morango": "Fresa",
+            "Chocolate": "Chocolate",
+            "Baunilha": "Vainilla",
+            "Paçoca": "Maní caramelizado",
+            "Pintarolas": "Lentejas de chocolate",
+            "Granola": "Granola",
+            "Marshmallow": "Malvavisco",
+            "Escamas de chocolate ao leite": "Láminas de chocolate con leche",
+            "Morango (dependendo da época)": "Fresa (según la temporada)",
+            "Adicionais selecionados": "Ingredientes seleccionados",
+            "Adicionais extra": "Ingredientes extra",
+            "Preço base": "Precio base",
+            "Preço total": "Precio total",
             "catalogTag": "ELIGE TU DELICIA",
             "catalogTitle": "El menú completo",
             "catalogIntro": "Consulta nuestros productos, precios y opciones disponibles.",
@@ -565,8 +685,20 @@ ${labels.total}: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
                 return;
             }
 
+            const milkshakeLabels = {
+                pt: ["Olá! Gostaria de encomendar um milkshake de", "com cobertura de", "O preço é"],
+                en: ["Hello! I would like to order a milkshake with", "and topping", "The price is"],
+                fr: ["Bonjour ! Je voudrais commander un milk-shake à", "avec la garniture", "Le prix est"],
+                es: ["¡Hola! Quisiera pedir un batido de", "con cobertura de", "El precio es"]
+            };
+            const labels = milkshakeLabels[currentLanguage] || milkshakeLabels.pt;
+            const translateValue = value => {
+                const dictionary = translations[currentLanguage] || {};
+                return dictionary[value] || value;
+            };
+
             const message =
-                `Olá! Gostaria de encomendar um milkshake de ${flavour.value}, com cobertura de ${topping.value}. O preço é 6,50 €.`;
+                `${labels[0]} ${translateValue(flavour.value)}, ${labels[1]} ${translateValue(topping.value)}. ${labels[2]} 6,50 €.`;
 
             const url =
                 `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`;
@@ -856,11 +988,44 @@ ${labels.total}: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
     ====================================== */
 
     const originalTextNodes = new WeakMap();
+    const originalAttributes = new WeakMap();
 
     function translatePage(language) {
 
         currentLanguage = language;
         const dictionary = translations[language] || {};
+
+        document.querySelectorAll("[alt], [aria-label], [title], [placeholder]").forEach(element => {
+            if (!originalAttributes.has(element)) {
+                originalAttributes.set(element, {
+                    alt: element.getAttribute("alt"),
+                    ariaLabel: element.getAttribute("aria-label"),
+                    title: element.getAttribute("title"),
+                    placeholder: element.getAttribute("placeholder")
+                });
+            }
+
+            const original = originalAttributes.get(element);
+
+            ["alt", "aria-label", "title", "placeholder"].forEach(attribute => {
+                const originalValue = attribute === "alt"
+                    ? original.alt
+                    : attribute === "aria-label"
+                        ? original.ariaLabel
+                        : attribute === "title"
+                            ? original.title
+                            : original.placeholder;
+
+                if (!originalValue) {
+                    return;
+                }
+
+                const translated = dictionary[originalValue]
+                    || (language === "pt" ? originalValue : originalValue);
+
+                element.setAttribute(attribute, translated);
+            });
+        });
 
         const walker = document.createTreeWalker(
             document.body,
@@ -883,7 +1048,18 @@ ${labels.total}: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
             }
 
             const normalized = trimmed.replace(/\s+/g, " ");
-            const translated = dictionary[normalized] || dictionary[trimmed];
+            let translated = dictionary[normalized] || dictionary[trimmed];
+
+            if (!translated) {
+                translated = normalized;
+                const entries = Object.entries(dictionary)
+                    .filter(([source]) => source.length > 2)
+                    .sort((a, b) => b[0].length - a[0].length);
+
+                entries.forEach(([source, replacement]) => {
+                    translated = translated.split(source).join(replacement);
+                });
+            }
 
             if (translated) {
 
