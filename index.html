@@ -95,17 +95,24 @@
 
             <nav class="navigation" id="navigation">
 
-                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#inicio" class="nav-link" data-i18n="navHome">Início</a>
 
-                <a href="#categorias" class="nav-link">Menu</a>
+                <a href="#categorias" class="nav-link" data-i18n="navMenu">Menu</a>
 
-                <a href="#sobre" class="nav-link">Sobre nós</a>
+                <a href="#sobre" class="nav-link" data-i18n="navAbout">Sobre nós</a>
 
-                <a href="#natal" class="nav-link">Especial de Natal</a>
+                <a href="#natal" class="nav-link" data-i18n="navChristmas">Especial de Natal</a>
 
-                <a href="#contactos" class="nav-link">Contactos</a>
+                <a href="#contactos" class="nav-link" data-i18n="navContact">Contactos</a>
 
             </nav>
+
+            <div class="language-switcher" aria-label="Escolher idioma">
+                <button type="button" class="language-button active" data-lang="pt" aria-label="Português" aria-pressed="true">🇵🇹</button>
+                <button type="button" class="language-button" data-lang="en" aria-label="English" aria-pressed="false">🇬🇧</button>
+                <button type="button" class="language-button" data-lang="fr" aria-label="Français" aria-pressed="false">🇫🇷</button>
+                <button type="button" class="language-button" data-lang="es" aria-label="Español" aria-pressed="false">🇪🇸</button>
+            </div>
 
             <a
                 href="https://wa.me/351935967955"
@@ -239,31 +246,31 @@
 
                 <div class="category-grid">
 
-                    <a href="#bolos" class="category-card">
+                    <a href="#catalogo-bolos" class="category-card">
                         <div class="category-icon">🎂</div>
                         <h3>Bolos</h3>
                         <p>Caseiros e de aniversário</p>
                     </a>
 
-                    <a href="#doces" class="category-card">
+                    <a href="#catalogo-doces" class="category-card">
                         <div class="category-icon">🍫</div>
                         <h3>Doces</h3>
                         <p>Brigadeiros e sobremesas</p>
                     </a>
 
-                    <a href="#acai" class="category-card">
+                    <a href="#catalogo-acai" class="category-card">
                         <div class="category-icon">🍧</div>
                         <h3>Açaí</h3>
                         <p>Taças e combinações deliciosas</p>
                     </a>
 
-                    <a href="#bebidas" class="category-card">
+                    <a href="#catalogo-bebidas" class="category-card">
                         <div class="category-icon">☕</div>
                         <h3>Bebidas</h3>
                         <p>Café, cappuccino e muito mais</p>
                     </a>
 
-                    <a href="#salgados" class="category-card">
+                    <a href="#catalogo-salgados" class="category-card">
                         <div class="category-icon">🥪</div>
                         <h3>Salgados</h3>
                         <p>Pequenas delícias salgadas</p>
@@ -417,7 +424,7 @@
 
                     <!-- PRODUTO 4 -->
 
-                    <article class="product-card" id="acai">
+                    <article class="product-card" id="acai-destaque">
 
                         <div class="product-image acai-image">
                         </div>
@@ -435,10 +442,10 @@
 
                             <div class="product-bottom">
 
-                                <strong>Desde 4,50 €</strong>
+                                <strong>Preços por tamanho</strong>
 
                                 <a
-                                    href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20tamanhos%20de%20a%C3%A7a%C3%AD."
+                                    href="#catalogo-acai"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="order-button"
@@ -557,7 +564,7 @@
 
                     <span class="section-tag">TUDO O QUE TEMOS PARA TI</span>
 
-                    <h2>O nosso menu</h2>
+                    <h2 data-i18n="catalogTitle">O nosso menu</h2>
 
                     <p>
                         Consulta as nossas opções e escolhe
@@ -569,7 +576,7 @@
 
                 <div class="menu-list">
 
-                    <a href="#bolos" class="menu-list-item">
+                    <a href="#catalogo-bolos" class="menu-list-item">
                         <span>🎂</span>
                         <div>
                             <h3>Bolos</h3>
@@ -579,7 +586,7 @@
                     </a>
 
 
-                    <a href="#doces" class="menu-list-item">
+                    <a href="#catalogo-doces" class="menu-list-item">
                         <span>🍫</span>
                         <div>
                             <h3>Doces e sobremesas</h3>
@@ -589,7 +596,7 @@
                     </a>
 
 
-                    <a href="#acai" class="menu-list-item">
+                    <a href="#catalogo-acai" class="menu-list-item">
                         <span>🍧</span>
                         <div>
                             <h3>Açaí</h3>
@@ -599,7 +606,7 @@
                     </a>
 
 
-                    <a href="#bebidas" class="menu-list-item">
+                    <a href="#catalogo-bebidas" class="menu-list-item">
                         <span>☕</span>
                         <div>
                             <h3>Bebidas</h3>
@@ -609,17 +616,17 @@
                     </a>
 
 
-                    <a href="#salgados" class="menu-list-item">
+                    <a href="#catalogo-salgados" class="menu-list-item">
                         <span>🥪</span>
                         <div>
                             <h3>Salgados</h3>
-                            <p>Pãezinhos de queijo: 10 unidades por 5,00 €.</p>
+                            <p>Tosta Mista, Crepioca e pãezinhos de queijo.</p>
                         </div>
                         <span class="menu-arrow">→</span>
                     </a>
 
 
-                    <a href="#gelinho" class="menu-list-item">
+                    <a href="#catalogo-gelados" class="menu-list-item">
                         <span>🍦</span>
                         <div>
                             <h3>Gelinho / sacolé gourmet</h3>
@@ -634,6 +641,148 @@
 
         </section>
 
+
+
+        <!-- =====================================
+             CATÁLOGO COMPLETO DE PRODUTOS
+        ====================================== -->
+        <section class="catalogue-section section-padding" id="catalogo">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-tag" data-i18n="catalogTag">ESCOLHE A TUA DELÍCIA</span>
+                    <h2 data-i18n="catalogTitle">O menu completo</h2>
+                    <p data-i18n="catalogIntro">Consulta os nossos produtos, preços e opções disponíveis.</p>
+                </div>
+
+                <section class="catalogue-group" id="catalogo-bolos">
+                    <div class="catalogue-heading"><span>🎂</span><div><h3 data-i18n="cakesTitle">Bolos</h3><p data-i18n="cakesIntro">Bolos preparados com carinho para todas as ocasiões.</p></div></div>
+                    <div class="catalogue-columns">
+                        <article class="catalogue-card">
+                            <h4 data-i18n="birthdayCakes">Bolos de aniversário</h4>
+                            <p data-i18n="customCakes">Bolos personalizados — valores sob consulta.</p>
+                            <a class="catalogue-order" target="_blank" rel="noopener noreferrer" href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20os%20bolos%20de%20anivers%C3%A1rio." data-i18n="askPrice">Consultar / Encomendar</a>
+                        </article>
+                        <article class="catalogue-card">
+                            <h4 data-i18n="homemadeCakes">Bolos caseiros</h4>
+                            <ul class="product-flavours">
+                                <li>Prestígio</li><li>Chocolate Vulcão</li><li>Cenoura Vulcão</li><li>Limão</li><li>Fubá com goiabada</li><li>Milho</li><li>Mandioca</li>
+                            </ul>
+                            <strong data-i18n="priceOnRequest">Valores sob consulta</strong>
+                            <a class="catalogue-order" target="_blank" rel="noopener noreferrer" href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20os%20sabores%20e%20pre%C3%A7os%20dos%20bolos%20caseiros." data-i18n="askPrice">Consultar / Encomendar</a>
+                        </article>
+                        <article class="catalogue-card">
+                            <h4 data-i18n="filledCakes">Bolos recheados simples</h4>
+                            <ul class="product-flavours"><li>Bolo de Brigadeiro</li><li>Prestígio</li><li>Cenoura com Chocolate</li></ul>
+                            <strong data-i18n="priceOnRequest">Valores sob consulta</strong>
+                            <a class="catalogue-order" target="_blank" rel="noopener noreferrer" href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20os%20bolos%20recheados." data-i18n="askPrice">Consultar / Encomendar</a>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="catalogue-group" id="catalogo-doces">
+                    <div class="catalogue-heading"><span>🍫</span><div><h3 data-i18n="sweetsTitle">Doces e sobremesas</h3><p data-i18n="sweetsIntro">Pequenos momentos de felicidade.</p></div></div>
+                    <div class="catalogue-columns">
+                        <article class="catalogue-card"><h4>Bolos de pote</h4><p data-i18n="jarDescription">Camadas de bolo e recheio.</p><strong>5,00 €</strong><a class="catalogue-order" target="_blank" rel="noopener noreferrer" href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20bolos%20de%20pote." data-i18n="order">Encomendar</a></article>
+                        <article class="catalogue-card"><h4>Brigadeiros</h4><p data-i18n="brigadeiroDescription">Docinhos brasileiros.</p><strong>1,00 € / unidade</strong><a class="catalogue-order" target="_blank" rel="noopener noreferrer" href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20brigadeiros." data-i18n="order">Encomendar</a></article>
+                        <article class="catalogue-card"><h4>Cone trufado</h4><p data-i18n="madeToOrder">Disponível apenas por encomenda.</p><strong>5,00 €</strong><a class="catalogue-order" target="_blank" rel="noopener noreferrer" href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20cone%20trufado." data-i18n="order">Encomendar</a></article>
+                        <article class="catalogue-card"><h4>Copo da felicidade</h4><p data-i18n="madeToOrder">Disponível apenas por encomenda.</p><strong>5,00 €</strong><a class="catalogue-order" target="_blank" rel="noopener noreferrer" href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20copo%20da%20felicidade." data-i18n="order">Encomendar</a></article>
+                        <article class="catalogue-card"><h4>Morango da paixão</h4><p data-i18n="seasonalMadeToOrder">Apenas na época dos morangos e por encomenda.</p><strong>5,00 €</strong><a class="catalogue-order" target="_blank" rel="noopener noreferrer" href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20saber%20se%20h%C3%A1%20Morango%20da%20Paix%C3%A3o%20dispon%C3%ADvel." data-i18n="askAvailability">Consultar disponibilidade</a></article>
+                        <article class="catalogue-card"><h4>Mousse Brasileiro — 250 ml</h4><p data-i18n="mousseDescription">Sobremesa cremosa.</p><strong>3,50 €</strong><a class="catalogue-order" target="_blank" rel="noopener noreferrer" href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20Mousse%20Brasileiro%20250ml." data-i18n="order">Encomendar</a></article>
+                    </div>
+                </section>
+
+                <section class="catalogue-group" id="catalogo-acai">
+                    <div class="catalogue-heading"><span>🍧</span><div><h3>Açaí</h3><p data-i18n="acaiIntro">Personaliza o teu copo ou escolhe a opção em garrafa.</p></div></div>
+                    <div class="catalogue-columns">
+                        <article class="catalogue-card">
+                            <h4 data-i18n="bottleAcai">Açaí na garrafa</h4><p data-i18n="bottleAcaiDescription">Formato garrafa.</p><strong>10,00 €</strong>
+                            <a class="catalogue-order" target="_blank" rel="noopener noreferrer" href="https://wa.me/351935967955?text=Ol%C3%A1!%20Gostaria%20de%20encomendar%20A%C3%A7a%C3%AD%20na%20garrafa." data-i18n="order">Encomendar</a>
+                        </article>
+                    </div>
+                    <div class="acai-builder">
+                        <div class="acai-builder-heading"><h4 data-i18n="buildAcai">Monta o teu açaí personalizado</h4><p data-i18n="buildAcaiIntro">Escolhe o tamanho e os teus adicionais favoritos.</p></div>
+                        <label for="acai-size" data-i18n="chooseSize">1. Escolhe o tamanho</label>
+                        <select id="acai-size">
+                            <option value="200 ml">200 ml</option><option value="270 ml">270 ml</option><option value="330 ml" selected>330 ml</option>
+                            <option value="350 ml">350 ml</option><option value="430 ml">430 ml</option><option value="530 ml">530 ml</option>
+                            <option value="630 ml">630 ml</option><option value="750 ml">750 ml</option><option value="1000 ml">1000 ml</option>
+                        </select>
+                        <p class="acai-included-note" id="acai-included-note" data-i18n="includedNote">Inclui até 4 adicionais, contando com fruta e cobertura. No tamanho de 1000 ml, inclui até 6 adicionais.</p>
+                        <div class="acai-options-grid">
+                            <fieldset><legend data-i18n="toppings">Coberturas</legend>
+                                <label><input type="checkbox" name="acai-extra" value="Leite Condensado"> Leite Condensado</label>
+                                <label><input type="checkbox" name="acai-extra" value="Nutella"> Nutella</label>
+                                <label><input type="checkbox" name="acai-extra" value="Calda de morango"> Calda de morango</label>
+                                <label><input type="checkbox" name="acai-extra" value="Calda de chocolate"> Calda de chocolate</label>
+                                <label><input type="checkbox" name="acai-extra" value="Mel"> Mel</label>
+                                <label><input type="checkbox" name="acai-extra" value="Manteiga de amendoim"> Manteiga de amendoim</label>
+                            </fieldset>
+                            <fieldset><legend data-i18n="dryToppings">Secos</legend>
+                                <label><input type="checkbox" name="acai-extra" value="Leite em Pó"> Leite em Pó</label>
+                                <label><input type="checkbox" name="acai-extra" value="Paçoca"> Paçoca</label>
+                                <label><input type="checkbox" name="acai-extra" value="Ovomaltine"> Ovomaltine</label>
+                                <label><input type="checkbox" name="acai-extra" value="Oreo"> Oreo</label>
+                                <label><input type="checkbox" name="acai-extra" value="Granola"> Granola</label>
+                                <label><input type="checkbox" name="acai-extra" value="Amendoim"> Amendoim</label>
+                                <label><input type="checkbox" name="acai-extra" value="Pintarolas"> Pintarolas</label>
+                                <label><input type="checkbox" name="acai-extra" value="Kit Kat"> Kit Kat</label>
+                                <label><input type="checkbox" name="acai-extra" value="Coco Ralado"> Coco Ralado</label>
+                                <label><input type="checkbox" name="acai-extra" value="Marshmallow"> Marshmallow</label>
+                                <label><input type="checkbox" name="acai-extra" value="Escamas de chocolate ao leite"> Escamas de chocolate ao leite</label>
+                            </fieldset>
+                            <fieldset><legend data-i18n="fruits">Frutas</legend>
+                                <label><input type="checkbox" name="acai-extra" value="Banana"> Banana</label>
+                                <label><input type="checkbox" name="acai-extra" value="Uva"> Uva</label>
+                                <label><input type="checkbox" name="acai-extra" value="Morango (dependendo da época)"> Morango (dependendo da época)</label>
+                                <label><input type="checkbox" name="acai-extra" value="Manga"> Manga</label>
+                                <label><input type="checkbox" name="acai-extra" value="Kiwi"> Kiwi</label>
+                            </fieldset>
+                        </div>
+                        <div class="acai-summary">
+                            <p><span data-i18n="selectedAdditions">Adicionais selecionados</span>: <strong id="acai-count">0</strong></p>
+                            <p id="acai-extra-cost">Adicionais extra: 0,00 €</p>
+                            <p class="small-note" data-i18n="acaiPriceNote">Preço base do tamanho: consultar. Cada adicional acima da quantidade incluída custa 0,50 €.</p>
+                            <button type="button" class="button button-primary" id="acai-order" data-i18n="sendAcaiOrder">Enviar escolha pelo WhatsApp</button>
+                            <p class="form-feedback" id="acai-feedback" aria-live="polite"></p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="catalogue-group" id="catalogo-bebidas">
+                    <div class="catalogue-heading"><span>🥤</span><div><h3 data-i18n="drinksTitle">Bebidas</h3><p data-i18n="drinksIntro">Para acompanhar qualquer momento.</p></div></div>
+                    <div class="catalogue-columns">
+                        <article class="catalogue-card"><h4>Café</h4><strong>0,90 €</strong></article>
+                        <article class="catalogue-card"><h4>Meia de leite</h4><strong>1,70 €</strong></article>
+                        <article class="catalogue-card"><h4>Capuccino da Preta</h4><strong>2,50 €</strong></article>
+                        <article class="catalogue-card"><h4>Chocolate Quente</h4><p data-i18n="winterOnly">Disponível somente no inverno.</p><strong>2,50 €</strong></article>
+                        <article class="catalogue-card"><h4>Sumo Natural — Especial Verão</h4><p data-i18n="summerOnly">Especial de verão.</p><strong>3,00 €</strong></article>
+                        <article class="catalogue-card"><h4>Milkshake</h4><p data-i18n="milkshakeDescription">Sabores: morango, chocolate ou baunilha. Escolhe uma cobertura.</p><strong>6,50 €</strong>
+                            <label for="milkshake-flavour" data-i18n="flavour">Sabor</label>
+                            <select id="milkshake-flavour"><option>Morango</option><option>Chocolate</option><option>Baunilha</option></select>
+                            <label for="milkshake-topping" data-i18n="topping">Cobertura</label>
+                            <select id="milkshake-topping"><option>Leite condensado</option><option>Mel</option><option>Calda de morango</option><option>Calda de chocolate</option></select>
+                            <button type="button" class="catalogue-order" id="milkshake-order" data-i18n="orderByWhatsapp">Encomendar pelo WhatsApp</button>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="catalogue-group" id="catalogo-salgados">
+                    <div class="catalogue-heading"><span>🥪</span><div><h3 data-i18n="savouryTitle">Salgados</h3><p data-i18n="savouryIntro">Opções salgadas para qualquer hora.</p></div></div>
+                    <div class="catalogue-columns">
+                        <article class="catalogue-card"><h4>Tosta Mista</h4><strong>3,50 €</strong></article>
+                        <article class="catalogue-card"><h4>Crepioca</h4><strong>3,00 €</strong></article>
+                        <article class="catalogue-card"><h4>Pãezinhos de queijo</h4><p data-i18n="cheeseBreadDescription">10 unidades.</p><strong>5,00 € / 10 unidades</strong></article>
+                    </div>
+                </section>
+
+                <section class="catalogue-group" id="catalogo-gelados">
+                    <div class="catalogue-heading"><span>🍦</span><div><h3 data-i18n="frozenTitle">Gelados</h3><p data-i18n="frozenIntro">Uma opção cremosa e refrescante.</p></div></div>
+                    <div class="catalogue-columns">
+                        <article class="catalogue-card"><h4>Gelinho / sacolé gourmet</h4><strong>3,50 €</strong></article>
+                    </div>
+                </section>
+            </div>
+        </section>
 
         <!-- =====================================
              ESPECIAL DE NATAL
