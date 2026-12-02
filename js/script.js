@@ -1417,6 +1417,63 @@ ${labels.total}: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
     const originalTextNodes = new WeakMap();
     const originalAttributes = new WeakMap();
 
+    const globalTextTranslations = {
+        en: {
+            "Visita-nos": "Visit us",
+            "Vem adoçar o teu dia": "Come sweeten your day",
+            "Tosta Mista": "Ham and cheese toastie",
+            "Crepioca": "Crepioca",
+            "pãezinhos de queijo": "cheese rolls",
+            "Tosta Mista, Crepioca e pãezinhos de queijo.": "Ham and cheese toastie, crepioca and cheese rolls.",
+            "Uma delícia cremosa e refrescante por 3,50 €.": "A creamy and refreshing treat for 3.50 €.",
+            "Inclui até 4 adicionais": "Includes up to 4 toppings",
+            "contando com fruta e cobertura": "including fruit and sauce",
+            "No tamanho de 1000 ml": "The 1000 ml size",
+            "inclui até 6 adicionais": "includes up to 6 toppings",
+            "Cada adicional acima da quantidade incluída custa": "Each topping above the included quantity costs",
+            "os restantes incluem até 4": "the others include up to 4",
+            "Consultar sobremesas": "Explore desserts",
+            "Website oficial da PRETA MALUCA": "Official PRETA MALUCA website",
+            "Feito com amor e servido com carinho": "Made with love and served with care"
+        },
+        fr: {
+            "Visita-nos": "Nous rendre visite",
+            "Vem adoçar o teu dia": "Venez adoucir votre journée",
+            "Tosta Mista": "Croque-monsieur",
+            "Crepioca": "Crepioca",
+            "pãezinhos de queijo": "petits pains au fromage",
+            "Tosta Mista, Crepioca e pãezinhos de queijo.": "Croque-monsieur, crepioca et petits pains au fromage.",
+            "Uma delícia cremosa e refrescante por 3,50 €.": "Une gourmandise crémeuse et rafraîchissante à 3,50 €.",
+            "Inclui até 4 adicionais": "Inclut jusqu’à 4 garnitures",
+            "contando com fruta e cobertura": "fruit et sauce compris",
+            "No tamanho de 1000 ml": "La taille de 1000 ml",
+            "inclui até 6 adicionais": "inclut jusqu’à 6 garnitures",
+            "Cada adicional acima da quantidade incluída custa": "Chaque garniture au-delà de la quantité incluse coûte",
+            "os restantes incluem até 4": "les autres en incluent jusqu’à 4",
+            "Consultar sobremesas": "Découvrir les desserts",
+            "Website oficial da PRETA MALUCA": "Site officiel de PRETA MALUCA",
+            "Feito com amor e servido com carinho": "Fait avec amour et servi avec soin"
+        },
+        es: {
+            "Visita-nos": "Visítanos",
+            "Vem adoçar o teu dia": "Ven a endulzar tu día",
+            "Tosta Mista": "Sándwich mixto",
+            "Crepioca": "Crepioca",
+            "pãezinhos de queijo": "panecillos de queso",
+            "Tosta Mista, Crepioca e pãezinhos de queijo.": "Sándwich mixto, crepioca y panecillos de queso.",
+            "Uma delícia cremosa e refrescante por 3,50 €.": "Una delicia cremosa y refrescante por 3,50 €.",
+            "Inclui até 4 adicionais": "Incluye hasta 4 ingredientes",
+            "contando com fruta e cobertura": "contando fruta y cobertura",
+            "No tamanho de 1000 ml": "El tamaño de 1000 ml",
+            "inclui até 6 adicionais": "incluye hasta 6 ingredientes",
+            "Cada adicional acima da quantidade incluída custa": "Cada ingrediente adicional a la cantidad incluida cuesta",
+            "os restantes incluem até 4": "los demás incluyen hasta 4",
+            "Consultar sobremesas": "Consultar postres",
+            "Website oficial da PRETA MALUCA": "Web oficial de PRETA MALUCA",
+            "Feito com amor e servido com carinho": "Hecho con amor y servido con cariño"
+        }
+    };
+
     function translatePage(language) {
 
         currentLanguage = language;
@@ -1484,6 +1541,17 @@ ${labels.total}: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
                     .sort((a, b) => b[0].length - a[0].length);
 
                 entries.forEach(([source, replacement]) => {
+                    translated = translated.split(source).join(replacement);
+                });
+            }
+
+            if (language !== "pt") {
+                const globalDictionary =
+                    globalTextTranslations[language] || {};
+                const globalEntries = Object.entries(globalDictionary)
+                    .sort((a, b) => b[0].length - a[0].length);
+
+                globalEntries.forEach(([source, replacement]) => {
                     translated = translated.split(source).join(replacement);
                 });
             }
