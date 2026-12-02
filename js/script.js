@@ -520,8 +520,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (footerCopyright) {
 
-        footerCopyright.textContent =
-            `© ${new Date().getFullYear()} PRETA MALUCA - Bolos & Encantos. Todos os direitos reservados.`;
+        footerCopyright.innerHTML =
+            `© ${new Date().getFullYear()} PRETA MALUCA - Bolos & Encantos. ` +
+            `<span data-i18n="copyrightRights">Todos os direitos reservados.</span> ` +
+            `by Grazielly Guimarães`;
     }
 
 
@@ -983,6 +985,7 @@ ${labels.total}: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
     };
 
     Object.assign(translations.en, {
+        "copyrightRights": "All rights reserved.",
         "🚗 Também disponível no Uber Eats!": "🚗 Also available on Uber Eats!",
         "Dos bolos caseiros ao delicioso açaí, temos sempre algo especial para adoçar o teu dia.": "From homemade cakes to delicious açaí, we always have something special to sweeten your day.",
         "UM MUNDO DE SABORES": "A WORLD OF FLAVOURS",
@@ -1132,6 +1135,7 @@ ${labels.total}: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
     });
 
     Object.assign(translations.fr, {
+        "copyrightRights": "Tous droits réservés.",
         "🚗 Também disponível no Uber Eats!": "🚗 Également disponible sur Uber Eats !",
         "Dos bolos caseiros ao delicioso açaí, temos sempre algo especial para adoçar o teu dia.": "Des gâteaux maison à l’açaï délicieux, nous avons toujours quelque chose de spécial pour égayer votre journée.",
         "UM MUNDO DE SABORES": "UN MONDE DE SAVEURS",
@@ -1271,6 +1275,7 @@ ${labels.total}: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
     });
 
     Object.assign(translations.es, {
+        "copyrightRights": "Todos los derechos reservados.",
         "🚗 Também disponível no Uber Eats!": "🚗 También disponible en Uber Eats",
         "Dos bolos caseiros ao delicioso açaí, temos sempre algo especial para adoçar o teu dia.": "De las tartas caseras al delicioso açaí, siempre tenemos algo especial para endulzar tu día.",
         "UM MUNDO DE SABORES": "UN MUNDO DE SABORES",
