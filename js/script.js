@@ -161,11 +161,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const acaiSize = document.getElementById("acai-size");
 
     const acaiChecks = [
-        ...document.querySelectorAll('input[name="acai-topping"]')
+        ...document.querySelectorAll('input[name="acai-extra"]')
     ];
 
-    const acaiSummary = document.getElementById("acai-summary");
-    const acaiExtraPrice = document.getElementById("acai-extra-price");
+    const acaiCount = document.getElementById("acai-count");
+    const acaiExtraCost = document.getElementById("acai-extra-cost");
+    const acaiBasePrice = document.getElementById("acai-base-price");
+    const acaiTotalPrice = document.getElementById("acai-total-price");
     const acaiOrder = document.getElementById("acai-order");
 
     function getAcaiSelection() {
@@ -181,29 +183,51 @@ document.addEventListener("DOMContentLoaded", () => {
         const extraCount = Math.max(0, selected.length - included);
 
         const extraPrice = extraCount * 0.50;
+        const selectedOption = acaiSize
+            ? acaiSize.options[acaiSize.selectedIndex]
+            : null;
+        const basePrice = selectedOption
+            ? Number(selectedOption.dataset.price)
+            : 0;
+        const totalPrice = basePrice + extraPrice;
 
         return {
             selected,
             included,
             extraCount,
-            extraPrice
+            extraPrice,
+            basePrice,
+            totalPrice
         };
     }
 
     function updateAcaiSummary() {
 
-        if (!acaiSize || !acaiSummary || !acaiExtraPrice) {
+        if (!acaiSize) {
             return;
         }
 
         const data = getAcaiSelection();
 
-        acaiSummary.textContent =
-            `Selecionaste ${data.selected.length} toppings. Incluídos: ${data.included}.`;
+        if (acaiCount) {
+            acaiCount.textContent = String(data.selected.length);
+        }
 
-        acaiExtraPrice.textContent = data.extraCount > 0
-            ? `Toppings adicionais: ${data.extraCount} × 0,50 € = ${data.extraPrice.toFixed(2).replace(".", ",")} €`
-            : "Toppings adicionais: 0,00 €";
+        if (acaiExtraCost) {
+            acaiExtraCost.textContent = data.extraCount > 0
+                ? `Adicionais extra: ${data.extraCount} × 0,50 € = ${data.extraPrice.toFixed(2).replace(".", ",")} €`
+                : "Adicionais extra: 0,00 €";
+        }
+
+        if (acaiBasePrice) {
+            acaiBasePrice.textContent =
+                `Preço base: ${data.basePrice.toFixed(2).replace(".", ",")} €`;
+        }
+
+        if (acaiTotalPrice) {
+            acaiTotalPrice.innerHTML =
+                `<strong>Preço total: ${data.totalPrice.toFixed(2).replace(".", ",")} €</strong>`;
+        }
     }
 
     if (acaiSize) {
@@ -238,8 +262,8 @@ Toppings escolhidos: ${toppings}.
 Toppings incluídos: ${data.included}.
 Toppings adicionais: ${data.extraCount}.
 Valor dos toppings adicionais: ${data.extraPrice.toFixed(2).replace(".", ",")} €.
-
-Gostaria de confirmar o preço total, por favor.`;
+Preço base: ${data.basePrice.toFixed(2).replace(".", ",")} €.
+Preço total: ${data.totalPrice.toFixed(2).replace(".", ",")} €.`;
 
             const url =
                 `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(message)}`;

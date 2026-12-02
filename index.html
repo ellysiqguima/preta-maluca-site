@@ -703,9 +703,15 @@
                         <div class="acai-builder-heading"><h4 data-i18n="buildAcai">Monta o teu açaí personalizado</h4><p data-i18n="buildAcaiIntro">Escolhe o tamanho e os teus adicionais favoritos.</p></div>
                         <label for="acai-size" data-i18n="chooseSize">1. Escolhe o tamanho</label>
                         <select id="acai-size">
-                            <option value="200 ml">200 ml</option><option value="270 ml">270 ml</option><option value="330 ml" selected>330 ml</option>
-                            <option value="350 ml">350 ml</option><option value="430 ml">430 ml</option><option value="530 ml">530 ml</option>
-                            <option value="630 ml">630 ml</option><option value="750 ml">750 ml</option><option value="1000 ml">1000 ml</option>
+                            <option value="200" data-price="4.50">200 ml - 4,50 €</option>
+                            <option value="270" data-price="5.50">270 ml - 5,50 €</option>
+                            <option value="330" data-price="7.00" selected>330 ml - 7,00 €</option>
+                            <option value="350" data-price="8.00">350 ml - 8,00 €</option>
+                            <option value="430" data-price="8.50">430 ml - 8,50 €</option>
+                            <option value="530" data-price="9.50">530 ml - 9,50 €</option>
+                            <option value="630" data-price="10.50">630 ml - 10,50 €</option>
+                            <option value="750" data-price="12.50">750 ml - 12,50 €</option>
+                            <option value="1000" data-price="17.00">1000 ml - 17,00 €</option>
                         </select>
                         <p class="acai-included-note" id="acai-included-note" data-i18n="includedNote">Inclui até 4 adicionais, contando com fruta e cobertura. No tamanho de 1000 ml, inclui até 6 adicionais.</p>
                         <div class="acai-options-grid">
@@ -741,7 +747,9 @@
                         <div class="acai-summary">
                             <p><span data-i18n="selectedAdditions">Adicionais selecionados</span>: <strong id="acai-count">0</strong></p>
                             <p id="acai-extra-cost">Adicionais extra: 0,00 €</p>
-                            <p class="small-note" data-i18n="acaiPriceNote">Preço base do tamanho: consultar. Cada adicional acima da quantidade incluída custa 0,50 €.</p>
+                            <p id="acai-base-price">Preço base: 7,00 €</p>
+                            <p id="acai-total-price"><strong>Preço total: 7,00 €</strong></p>
+                            <p class="small-note" data-i18n="acaiPriceNote">Cada adicional acima da quantidade incluída custa 0,50 €. O tamanho de 1000 ml inclui até 6 adicionais; os restantes incluem até 4.</p>
                             <button type="button" class="button button-primary" id="acai-order" data-i18n="sendAcaiOrder">Enviar escolha pelo WhatsApp</button>
                             <p class="form-feedback" id="acai-feedback" aria-live="polite"></p>
                         </div>
